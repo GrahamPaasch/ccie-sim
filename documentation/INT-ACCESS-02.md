@@ -1,12 +1,13 @@
-# INT-DIST-02
+# INT-ACCESS-02
 
 ## Summary
 
+- Category: network
 - Device type: router
-- Management IP: 10.0.246.150
+- Management IP: 10.0.237.199
 - OS version: 15.6(2)T
-- Resolved DNS IP: 10.0.246.150
-- Running config: ../configs/INT-DIST-02.cfg
+- Resolved DNS IP: 10.0.237.199
+- Running config: ../configs/INT-ACCESS-02.cfg
 
 ## Show Version
 
@@ -19,7 +20,7 @@ Compiled Tue 22-Mar-16 16:19 by prod_rel_team
 
 ROM: Bootstrap program is IOSv
 
-INT-DIST-02 uptime is 3 hours, 22 minutes
+INT-ACCESS-02 uptime is 3 hours, 32 minutes
 System returned to ROM by reload
 System image file is "flash0:/vios-adventerprisek9-m"
 Last reload reason: Unknown reason
@@ -41,9 +42,9 @@ http://www.cisco.com/wwl/export/crypto/tool/stqrg.html
 If you require further assistance please contact us by sending email to
 export@cisco.com.
 
-Cisco IOSv (revision 1.0) with  with 836841K/209920K bytes of memory.
-Processor board ID 9CDTJV2VW7TC2FUCV9Z7F
-16 Gigabit Ethernet interfaces
+Cisco IOSv (revision 1.0) with  with 460009K/62464K bytes of memory.
+Processor board ID 9Q16F0F9O7GCQ7NHZN4K3
+4 Gigabit Ethernet interfaces
 DRAM configuration is 72 bits wide with parity disabled.
 256K bytes of non-volatile configuration memory.
 2097152K bytes of ATA System CompactFlash 0 (Read/Write)
@@ -63,18 +64,6 @@ Interface                  IP-Address      OK? Method Status                Prot
 GigabitEthernet0/0         unassigned      YES NVRAM  administratively down down
 GigabitEthernet0/1         unassigned      YES NVRAM  administratively down down
 GigabitEthernet0/2         unassigned      YES NVRAM  administratively down down
-GigabitEthernet0/3         unassigned      YES NVRAM  administratively down down
-GigabitEthernet0/4         unassigned      YES NVRAM  administratively down down
-GigabitEthernet0/5         unassigned      YES NVRAM  administratively down down
-GigabitEthernet0/6         unassigned      YES NVRAM  administratively down down
-GigabitEthernet0/7         unassigned      YES NVRAM  administratively down down
-GigabitEthernet0/8         unassigned      YES NVRAM  administratively down down
-GigabitEthernet0/9         unassigned      YES NVRAM  administratively down down
-GigabitEthernet0/10        unassigned      YES NVRAM  administratively down down
-GigabitEthernet0/11        unassigned      YES NVRAM  administratively down down
-GigabitEthernet0/12        unassigned      YES NVRAM  administratively down down
-GigabitEthernet0/13        unassigned      YES NVRAM  administratively down down
-GigabitEthernet0/14        unassigned      YES NVRAM  administratively down down
-GigabitEthernet0/15        10.0.246.150    YES DHCP   up                    up
+GigabitEthernet0/3         10.0.237.199    YES DHCP   up                    up
 ```
 

@@ -2,6 +2,7 @@
 
 ## Summary
 
+- Category: network
 - Device type: switch
 - Management IP: 10.0.106.59
 - OS version: 15.2(20170321:233949)
@@ -18,7 +19,7 @@ Compiled Wed 22-Mar-17 08:38 by mmen
 
 ROM: Bootstrap program is IOSv
 
-DATA-LS-04 uptime is 3 hours, 10 minutes
+DATA-LS-04 uptime is 3 hours, 19 minutes
 System returned to ROM by reload
 System image file is "flash0:/vios_l2-adventerprisek9-m"
 Last reload reason: Unknown reason

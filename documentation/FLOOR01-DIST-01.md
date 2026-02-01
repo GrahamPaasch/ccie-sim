@@ -2,6 +2,7 @@
 
 ## Summary
 
+- Category: network
 - Device type: router
 - Management IP: 10.0.122.150
 - OS version: 15.6(2)T
@@ -19,7 +20,7 @@ Compiled Tue 22-Mar-16 16:19 by prod_rel_team
 
 ROM: Bootstrap program is IOSv
 
-FLOOR01-DIST-01 uptime is 3 hours, 23 minutes
+FLOOR01-DIST-01 uptime is 3 hours, 30 minutes
 System returned to ROM by reload
 System image file is "flash0:/vios-adventerprisek9-m"
 Last reload reason: Unknown reason

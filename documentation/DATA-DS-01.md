@@ -2,6 +2,7 @@
 
 ## Summary
 
+- Category: network
 - Device type: router
 - Management IP: 10.0.204.106
 - OS version: 17.4R1.16
