@@ -1,0 +1,4 @@
+show cdp neighbors detail
+
+Total cdp entries displayed : 0
+INT-ACCESS-01#

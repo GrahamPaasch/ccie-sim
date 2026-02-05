@@ -1,0 +1,5 @@
+show interfaces status
+                                  ^
+% Invalid input detected at '^' marker.
+
+INT-ACCESS-02#

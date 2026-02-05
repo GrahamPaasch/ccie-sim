@@ -1,0 +1,5 @@
+show lldp neighbors detail
+                                        ^
+syntax error, expecting <command>.
+
+gpaasch@DATA-DS-02> 

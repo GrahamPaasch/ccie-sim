@@ -1,0 +1,7 @@
+# ICMP sweep via ping (non-root)
+# Started: 2026-01-26T22:26:18Z
+# Subnet: 192.168.122.0/24
+# Command: seq 1 254 | xargs -P 20 -I{} sh -c 'ping -c1 -W1 192.168.122.{} >/dev/null 2>&1 && echo 192.168.122.{}'
+192.168.122.1
+192.168.122.4
+# Completed: 2026-01-26T22:26:31Z

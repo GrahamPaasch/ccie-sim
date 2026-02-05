@@ -1,0 +1,5 @@
+show interfaces status
+                                ^
+% Invalid input detected at '^' marker.
+
+WAN-DIST-02#

@@ -5,18 +5,20 @@
 | CORE-OOB | network | unknown |  |  |  | DNS resolution failed |
 | DATA-DS-01 | network | router | 10.0.204.106 | 10.0.204.106 | 17.4R1.16 | ok |
 | DATA-DS-02 | network | router | 10.0.131.149 | 10.0.131.149 | 17.4R1.16 | ok |
-| DATA-LS-01 | network | switch | 10.0.102.248 | 10.0.102.248 | 15.2(20170321:233949) | ok |
-| DATA-LS-02 | network | switch | 10.0.154.23 | 10.0.154.23 | 15.2(20170321:233949) | ok |
-| DATA-LS-03 | network | switch | 10.0.182.179 | 10.0.182.179 | 15.2(20170321:233949) | ok |
-| DATA-LS-04 | network | switch | 10.0.106.59 | 10.0.106.59 | 15.2(20170321:233949) | ok |
+| DATA-LS-01 | network | switch | 10.0.102.208 | 10.0.102.208 | 15.2(20170321:233949) | ok |
+| DATA-LS-02 | network | switch | 10.0.153.239 | 10.0.153.239 | 15.2(20170321:233949) | ok |
+| DATA-LS-03 | network | switch | 10.0.182.139 | 10.0.182.139 | 15.2(20170321:233949) | ok |
+| DATA-LS-04 | network | switch | 10.0.106.19 | 10.0.106.19 | 15.2(20170321:233949) | ok |
 | DATACENTER-OOB | network | unknown |  |  |  | DNS resolution failed |
-| FLOOR01-ACCESS-01 | network | switch | 10.0.142.177 | 10.0.142.177 | 15.2(20170321:233949) | ok |
-| FLOOR01-ACCESS-02 | network | switch | 10.0.116.219 | 10.0.116.219 | 15.2(20170321:233949) | ok |
+| FLOOR01-ACCESS-01 | network | switch | 10.0.142.137 | 10.0.142.137 | 15.2(20170321:233949) | ok |
+| FLOOR01-ACCESS-02 | network | switch | 10.0.116.179 | 10.0.116.179 | 15.2(20170321:233949) | ok |
 | FLOOR01-DIST-01 | network | router | 10.0.122.150 | 10.0.122.150 | 15.6(2)T | ok |
 | FLOOR01-DIST-02 | network | router | 10.0.57.193 | 10.0.57.193 | 15.6(2)T | ok |
 | FLOOR01-OOB | network | unknown |  |  |  | DNS resolution failed |
 | INT-ACCESS-01 | network | router | 10.0.121.26 | 10.0.121.26 | 15.6(2)T | ok |
 | INT-ACCESS-02 | network | router | 10.0.237.199 | 10.0.237.199 | 15.6(2)T | ok |
+| INT-DIST-01 | network | router | 10.0.30.105 | 10.0.30.105 | 15.6(2)T | ok (CDP) |
+| INT-DIST-02 | network | router | 10.0.246.150 | 10.0.246.150 | 15.6(2)T | ok (CDP) |
 | INT-DS-01 | network | unknown |  |  |  | DNS resolution failed |
 | INT-DS-02 | network | unknown |  |  |  | DNS resolution failed |
 | INT-FIREWALL-01 | network | unknown |  |  |  | DNS resolution failed |
