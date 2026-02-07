@@ -61,12 +61,12 @@ Configuration register is 0x0
 
 ```text
 Interface                  IP-Address      OK? Method Status                Protocol
-GigabitEthernet0/0         unassigned      YES NVRAM  administratively down down
-GigabitEthernet0/1         unassigned      YES NVRAM  administratively down down
+GigabitEthernet0/0         172.16.255.8   YES NVRAM  up                    up
+GigabitEthernet0/1         172.16.255.10  YES NVRAM  up                    up
 GigabitEthernet0/2         unassigned      YES NVRAM  administratively down down
 GigabitEthernet0/3         unassigned      YES NVRAM  administratively down down
 GigabitEthernet0/4         unassigned      YES NVRAM  administratively down down
-GigabitEthernet0/5         unassigned      YES NVRAM  administratively down down
+GigabitEthernet0/5         172.16.254.0   YES NVRAM  up                    up
 GigabitEthernet0/6         unassigned      YES NVRAM  administratively down down
 GigabitEthernet0/7         unassigned      YES NVRAM  administratively down down
 GigabitEthernet0/8         unassigned      YES NVRAM  administratively down down

@@ -61,8 +61,8 @@ Configuration register is 0x0
 
 ```text
 Interface                  IP-Address      OK? Method Status                Protocol
-GigabitEthernet0/0         unassigned      YES NVRAM  administratively down down
-GigabitEthernet0/1         unassigned      YES NVRAM  administratively down down
+GigabitEthernet0/0         172.16.254.1   YES NVRAM  up                    up
+GigabitEthernet0/1         172.16.254.3   YES NVRAM  up                    up
 GigabitEthernet0/2         unassigned      YES NVRAM  administratively down down
 GigabitEthernet0/3         10.0.51.127     YES DHCP   up                    up
 ```

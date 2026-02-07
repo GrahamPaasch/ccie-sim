@@ -61,12 +61,14 @@ Configuration register is 0x0
 
 ```text
 Interface                  IP-Address      OK? Method Status                Protocol
-GigabitEthernet0/0         unassigned      YES NVRAM  administratively down down
-GigabitEthernet0/1         unassigned      YES NVRAM  administratively down down
+GigabitEthernet0/0         172.16.255.0   YES NVRAM  up                    up
+GigabitEthernet0/1         172.16.255.2   YES NVRAM  up                    up
 GigabitEthernet0/2         unassigned      YES NVRAM  administratively down down
 GigabitEthernet0/3         unassigned      YES NVRAM  administratively down down
-GigabitEthernet0/4         unassigned      YES NVRAM  administratively down down
-GigabitEthernet0/5         unassigned      YES NVRAM  administratively down down
+GigabitEthernet0/4         unassigned      YES NVRAM  up                    up
+GigabitEthernet0/4.101     172.16.101.2   YES NVRAM  up                    up
+GigabitEthernet0/5         unassigned      YES NVRAM  up                    up
+GigabitEthernet0/5.102     172.16.102.2   YES NVRAM  up                    up
 GigabitEthernet0/6         unassigned      YES manual down                  down
 GigabitEthernet0/7         unassigned      YES NVRAM  administratively down down
 GigabitEthernet0/8         unassigned      YES NVRAM  administratively down down
@@ -79,3 +81,7 @@ GigabitEthernet0/14        unassigned      YES NVRAM  administratively down down
 GigabitEthernet0/15        10.0.122.150    YES DHCP   up                    up
 ```
 
+## Gateway Redundancy
+
+- VLAN 101 HSRP VIP `172.16.101.1` (priority 110, preempt)
+- VLAN 102 HSRP VIP `172.16.102.1` (priority 110, preempt)

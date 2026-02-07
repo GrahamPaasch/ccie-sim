@@ -10,15 +10,15 @@
 | DATA-LS-03 | network | switch | 10.0.182.139 | 10.0.182.139 | 15.2(20170321:233949) | ok |
 | DATA-LS-04 | network | switch | 10.0.106.19 | 10.0.106.19 | 15.2(20170321:233949) | ok |
 | DATACENTER-OOB | network | unknown |  |  |  | DNS resolution failed |
-| FLOOR01-ACCESS-01 | network | switch | 10.0.142.137 | 10.0.142.137 | 15.2(20170321:233949) | ok |
-| FLOOR01-ACCESS-02 | network | switch | 10.0.116.179 | 10.0.116.179 | 15.2(20170321:233949) | ok |
-| FLOOR01-DIST-01 | network | router | 10.0.122.150 | 10.0.122.150 | 15.6(2)T | ok |
-| FLOOR01-DIST-02 | network | router | 10.0.57.193 | 10.0.57.193 | 15.6(2)T | ok |
+| FLOOR01-ACCESS-01 | network | switch | 10.0.142.137 | 10.0.142.137 | 15.2(20170321:233949) | ok (config updated 2026-02-05) |
+| FLOOR01-ACCESS-02 | network | switch | 10.0.116.179 | 10.0.116.179 | 15.2(20170321:233949) | ok (config updated 2026-02-05) |
+| FLOOR01-DIST-01 | network | router | 10.0.122.150 | 10.0.122.150 | 15.6(2)T | ok (config updated 2026-02-05) |
+| FLOOR01-DIST-02 | network | router | 10.0.57.193 | 10.0.57.193 | 15.6(2)T | ok (config updated 2026-02-05) |
 | FLOOR01-OOB | network | unknown |  |  |  | DNS resolution failed |
 | INT-ACCESS-01 | network | router | 10.0.121.26 | 10.0.121.26 | 15.6(2)T | ok |
 | INT-ACCESS-02 | network | router | 10.0.237.199 | 10.0.237.199 | 15.6(2)T | ok |
-| INT-DIST-01 | network | router | 10.0.30.105 | 10.0.30.105 | 15.6(2)T | ok (CDP) |
-| INT-DIST-02 | network | router | 10.0.246.150 | 10.0.246.150 | 15.6(2)T | ok (CDP) |
+| INT-DIST-01 | network | router | 10.0.30.105 | 10.0.30.105 | 15.6(2)T | ok (config updated 2026-02-05) |
+| INT-DIST-02 | network | router | 10.0.246.150 | 10.0.246.150 | 15.6(2)T | ok (config updated 2026-02-05) |
 | INT-DS-01 | network | unknown |  |  |  | DNS resolution failed |
 | INT-DS-02 | network | unknown |  |  |  | DNS resolution failed |
 | INT-FIREWALL-01 | network | unknown |  |  |  | DNS resolution failed |
@@ -37,8 +37,7 @@
 | TECHYES-CORE-02 | network | router | 10.0.139.119 | 10.0.139.119 | 17.4R1.16 | ok |
 | WAN | logical | logical |  |  |  | logical entry (no SSH) |
 | WAN-ACCESS-01 | network | router | 10.0.102.111 | 10.0.102.111 | 15.6(2)T | ok |
-| WAN-ACCESS-02 | network | router | 10.0.51.127 | 10.0.51.127 | 15.6(2)T | ok |
-| WAN-DIST-01 | network | router | 10.0.145.123 | 10.0.145.123 | 15.6(2)T | ok |
-| WAN-DIST-02 | network | router | 10.0.45.144 | 10.0.45.144 | 15.6(2)T | ok |
+| WAN-ACCESS-02 | network | router | 10.0.51.127 | 10.0.51.127 | 15.6(2)T | ok (config updated 2026-02-05) |
+| WAN-DIST-01 | network | router | 10.0.145.123 | 10.0.145.123 | 15.6(2)T | ok (config updated 2026-02-05) |
+| WAN-DIST-02 | network | router | 10.0.45.144 | 10.0.45.144 | 15.6(2)T | ok (config updated 2026-02-05) |
 | WAN-OOB | network | unknown |  |  |  | DNS resolution failed |
-

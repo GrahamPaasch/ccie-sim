@@ -76,3 +76,7 @@ GigabitEthernet3/2     unassigned      YES unset  down                  down
 GigabitEthernet3/3     unassigned      YES unset  down                  down
 ```
 
+## Switchport Configuration
+
+- Trunk uplink: `GigabitEthernet0/1` to `FLOOR01-DIST-01 Gi0/5`, allowed VLANs `102`
+- Trunk uplink: `GigabitEthernet0/2` to `FLOOR01-DIST-02 Gi0/5`, allowed VLANs `102`
